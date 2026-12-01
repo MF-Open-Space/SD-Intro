@@ -8,17 +8,14 @@ A system is a collection of elements working together toward a purpose. A compon
 
 Teachers record attendance and administrators review records. Both are outside the attendance software, even though they are part of the wider school system.
 
-```mermaid
-flowchart LR
-    T[Teacher] -->|Record attendance| A
-    M[Administrator] -->|Review records| A
-    subgraph S[Attendance system]
-        A[Application]
-        A --> D[(Records)]
-    end
-```
 
 The application and its record store are inside the software boundary. The teacher and administrator interact with it through an interface, such as a screen. A boundary helps us decide what our software is responsible for.
+
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/02-systems-and-boundaries.svg)
+
+[Editable Excalidraw board](diagrams/02-systems-and-boundaries.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
 
 ## Practice
 

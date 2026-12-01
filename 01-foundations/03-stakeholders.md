@@ -15,6 +15,12 @@ A stakeholder is a person or group that uses, operates, influences or is affecte
 
 These are possible needs, not confirmed facts. Ask stakeholders and observe their work. A teacher may prefer a quick recording screen while an administrator may need a detailed report. Both needs can influence the design.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/03-stakeholders.svg)
+
+[Editable Excalidraw board](diagrams/03-stakeholders.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Name a stakeholder in a meeting-room reservation system who may never use the software. What might they need?

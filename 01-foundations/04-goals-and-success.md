@@ -15,6 +15,12 @@ A product goal describes the improvement we want. A success criterion describes 
 
 The two-minute target is hypothetical. Measure the current process and agree on a realistic target. Testing that a record saves is different from checking whether teachers actually save time.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/04-goals-and-success.svg)
+
+[Editable Excalidraw board](diagrams/04-goals-and-success.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Give a goal, success criterion and requirement for a room reservation system.

@@ -12,6 +12,12 @@ A simple design might describe a teacher's screen, an application that handles a
 
 System design is useful even for small applications. A sketch and a few clear decisions may be enough. More complex needs may require more detailed designs.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/01-purpose.svg)
+
+[Editable Excalidraw board](diagrams/01-purpose.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A club wants an application to reserve meeting rooms. Give one design question and one implementation question.
