@@ -2,31 +2,27 @@
 
 **Learning objective:** Identify stakeholders and understand how their needs influence design.
 
-A stakeholder is a person or group that affects, uses, operates or is affected by a system. A user is one kind of stakeholder, but not every stakeholder directly uses the software.
-
-An actor is a role or external system that interacts with the system. Stakeholders and actors are related concepts, not synonyms.
+A stakeholder is a person or group that uses, operates, influences or is affected by a system. Not every stakeholder is a user. An actor is a role or external system that interacts with the software.
 
 ## Example
 
 | Stakeholder | Possible need |
 | --- | --- |
-| Teachers | Record attendance quickly, including during outages. |
-| Administrators | Obtain accurate daily records. |
-| Students | Have their attendance recorded and corrected fairly. |
-| IT staff | Maintain the application within available resources. |
+| Teachers | Record attendance quickly. |
+| Administrators | Review accurate daily records. |
+| Students | Have attendance recorded fairly. |
+| IT staff | Maintain the application easily. |
 
-These needs can conflict. Administrators may want immediately updated reports, while teachers need to work offline. A design may need to distinguish locally saved records from synchronized records and communicate their status clearly.
-
-The table contains hypotheses until the school confirms them. Interview stakeholders, observe existing processes and examine relevant evidence. AI can suggest questions but cannot confirm what a real stakeholder needs without reliable input.
+These are possible needs, not confirmed facts. Ask stakeholders and observe their work. A teacher may prefer a quick recording screen while an administrator may need a detailed report. Both needs can influence the design.
 
 ## Practice
 
-For the meeting-room reservation system, identify a stakeholder who may never use the application directly. Explain a need that could affect the design.
+Name a stakeholder in a meeting-room reservation system who may never use the software. What might they need?
 
 <details>
 <summary>Suggested answer</summary>
 
-Facilities staff might need rooms to be unavailable during maintenance even if they never make reservations. The design must account for maintenance restrictions through an agreed process.
+Facilities staff may need rooms to be marked unavailable during maintenance. Discuss how the club will communicate maintenance periods.
 
 </details>
 

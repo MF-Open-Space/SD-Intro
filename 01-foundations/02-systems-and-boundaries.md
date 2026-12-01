@@ -2,38 +2,32 @@
 
 **Learning objective:** Identify a system, its environment, its components and its interfaces.
 
-A system is a collection of interacting elements organized to achieve a purpose. A component is a part of that system with a responsibility. A boundary distinguishes what is inside the system we are designing from what is outside it.
-
-An interface defines how elements interact across a boundary. It may be a user interface, an API, a file format or an internal function contract.
+A system is a collection of elements working together toward a purpose. A component is a part with a responsibility. A boundary separates the system we are designing from its environment. An interface is how two elements interact.
 
 ## Example
 
-Consider the school attendance application. Teachers and administrators interact with it; the school's existing student registry may supply student information.
+Teachers record attendance and administrators review records. Both are outside the attendance software, even though they are part of the wider school system.
 
 ```mermaid
 flowchart LR
     T[Teacher] -->|Record attendance| A
     M[Administrator] -->|Review records| A
-    subgraph S[Attendance system boundary]
-        A[Attendance application]
+    subgraph S[Attendance system]
+        A[Application]
+        A --> D[(Records)]
     end
-    A -->|Read student information| R[Student registry]
 ```
 
-This context diagram tells us who interacts with the system and what it depends on. It does not specify the internal architecture.
-
-Inside the system, we might later identify responsibilities for recording attendance, synchronizing records and producing reports. These need not become separate services: they could be modules in one application.
-
-A boundary is a design choice. If the attendance system also manages student enrollment, its scope changes. If enrollment remains elsewhere, the attendance system must account for its dependency on the registry.
+The application and its record store are inside the software boundary. The teacher and administrator interact with it through an interface, such as a screen. A boundary helps us decide what our software is responsible for.
 
 ## Practice
 
-Draw a context diagram for a meeting-room reservation system. Include members, administrators and an existing identity provider. Identify one responsibility inside the boundary and one outside it.
+Draw a boundary around a meeting-room reservation application. Show a member and an administrator outside it. Name one responsibility inside and one outside.
 
 <details>
 <summary>Suggested answer</summary>
 
-Reservation management belongs inside the system; verifying user identity may be delegated to the external identity provider. The reservation system still needs to enforce its own authorization rules.
+Managing reservations is inside. Cleaning the rooms is outside. Both matter to the club, but the software need not perform both tasks.
 
 </details>
 
