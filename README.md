@@ -2,6 +2,8 @@
 
 A concise introduction to the reasoning behind software system design. Learn to frame a problem, identify system boundaries, develop a design, evaluate alternatives and communicate decisions before studying advanced architectural patterns.
 
+[Open the visual learning website](https://mf-open-space.github.io/SD-Intro/).
+
 This course complements [Engineering Thinking Framework](https://github.com/MF-Open-Space/ETF). The course teaches concepts; Engineering Thinking Framework provides a practical process for applying them: Frame → Design → Build → Verify.
 
 ## Curriculum
