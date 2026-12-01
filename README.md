@@ -31,3 +31,17 @@ Suggestions, corrections and practical feedback are welcome through issues and p
 ## References
 
 See [references](references.md) for the source outline and suggested deeper reading.
+
+## Run the learning platform locally
+
+Use Node.js 24.21.0 and npm. From the repository root:
+
+```sh
+cd web
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. The site reads the original course Markdown and diagrams directly.
+
+Before publishing, run `npm run typecheck`, `npm test`, `npm run build` and `npm run test:browser` from `web/`. Install the browser once with `npx playwright install chromium`. GitHub Actions runs these checks and deploys the production build to GitHub Pages.
