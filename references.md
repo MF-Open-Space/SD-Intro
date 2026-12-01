@@ -12,4 +12,4 @@ These are resources identified in the supplied NotebookLM research. They are rec
 - Len Bass, Paul Clements and Rick Kazman, *Software Architecture in Practice*, third edition — architectural structures, stakeholders, quality attributes and trade-offs.
 - Martin Kleppmann, *Designing Data-Intensive Applications* — reliability, scalability, maintainability and data-system behavior.
 - [System Design Notebook](https://github.com/Y4NN777/system-design-notebook) — practical examples and further study.
-- Breakscale — system-design simulation resource identified in the research notes. Suitable for later experiments involving load and failures; not required for this introductory module.
+- Breakscale — system-design simulation resource identified in the research notes. Suitable for later experiments involving load and failures; not required for this introductory course.

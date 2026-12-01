@@ -29,4 +29,4 @@ Show a paper sketch of the availability screen to members. Ask them to find a fr
 
 **Apply with Engineering Thinking Framework:** Design and Build can include focused experiments; Verify assesses their evidence and limitations.
 
-**Module complete:** Produce a responsibility map, rough workload estimates, a candidate architecture and a short list of questions to investigate. Module 04 will examine how to compare alternatives and make justified decisions.
+**Module complete:** Produce a responsibility map, rough workload estimates, a candidate architecture and a short list of questions to investigate. [Module 04 — Design Decisions](../04-design-decisions/01-candidate-approaches.md) examines how to compare alternatives and make justified decisions.
