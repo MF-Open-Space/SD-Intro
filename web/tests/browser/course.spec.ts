@@ -318,8 +318,14 @@ test("mobile navigation and keyboard input work with reduced motion across the c
     .click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(title(1));
   await expect(page.getByRole("dialog")).not.toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Next step", exact: true }),
+  ).toBeInViewport();
   await page.getByRole("button", { name: "Next step", exact: true }).focus();
   await page.keyboard.press("Enter");
+  await expect(
+    page.getByRole("button", { name: "Next step", exact: true }),
+  ).toBeInViewport();
   await expect(page.locator('[data-label="Application logic"]')).toBeVisible();
   for (let i = 0; i < 20; i++) {
     await open(page, i);

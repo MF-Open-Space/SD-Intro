@@ -1,5 +1,7 @@
 import {
+  Children,
   createContext,
+  isValidElement,
   useContext,
   useEffect,
   useId,
@@ -174,6 +176,11 @@ export function Explore({
   step?: number;
   total?: number;
 }) {
+  const compact = useCompact();
+  const childItems = Children.toArray(children);
+  const controls = childItems.find(
+    (child) => isValidElement(child) && child.type === StepControls,
+  );
   return (
     <section className="exploration" aria-label={title}>
       <header className="exploration-header">
@@ -197,7 +204,10 @@ export function Explore({
           </div>
         </div>
       )}
-      {children}
+      {compact && controls}
+      {compact && controls
+        ? childItems.filter((child) => child !== controls)
+        : children}
       {status && (
         <div
           className="learning-feedback"
