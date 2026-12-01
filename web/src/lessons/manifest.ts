@@ -1,5 +1,3 @@
-export type InteractionKey =
-  "purpose" | "boundaries" | "stakeholders" | "goals";
 export interface Lesson {
   id: string;
   source: string;
@@ -7,7 +5,6 @@ export interface Lesson {
   moduleTitle: string;
   order: number;
   title: string;
-  interaction?: InteractionKey;
 }
 export const lessons: readonly Lesson[] = [
   {
@@ -17,7 +14,6 @@ export const lessons: readonly Lesson[] = [
     moduleTitle: "Foundations",
     order: 1,
     title: "01 \u2014 The Purpose of System Design",
-    interaction: "purpose",
   },
   {
     id: "01-foundations/02-systems-and-boundaries",
@@ -26,7 +22,6 @@ export const lessons: readonly Lesson[] = [
     moduleTitle: "Foundations",
     order: 2,
     title: "02 \u2014 Systems, Components and Boundaries",
-    interaction: "boundaries",
   },
   {
     id: "01-foundations/03-stakeholders",
@@ -35,7 +30,6 @@ export const lessons: readonly Lesson[] = [
     moduleTitle: "Foundations",
     order: 3,
     title: "03 \u2014 Stakeholders and Their Needs",
-    interaction: "stakeholders",
   },
   {
     id: "01-foundations/04-goals-and-success",
@@ -44,7 +38,6 @@ export const lessons: readonly Lesson[] = [
     moduleTitle: "Foundations",
     order: 4,
     title: "04 \u2014 Product Goals and Success Criteria",
-    interaction: "goals",
   },
   {
     id: "02-problem-framing/01-problem-statement",

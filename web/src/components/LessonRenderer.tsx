@@ -13,9 +13,7 @@ import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import rehypeSanitize from "rehype-sanitize";
 import { markdownSchema } from "./markdownSchema";
-import { Experience } from "../interactive/Experiences";
 import { headingId, resolveContentLink, readRoute } from "../lessons/resolve";
-import type { InteractionKey } from "../lessons/manifest";
 
 const MathMarkdown = lazy(() => import("./MathMarkdown"));
 function plainText(value: ReactNode): string {
@@ -30,11 +28,9 @@ function plainText(value: ReactNode): string {
 export const LessonRenderer = memo(function LessonRenderer({
   source,
   markdown,
-  interaction,
 }: {
   source: string;
   markdown: string;
-  interaction?: InteractionKey;
 }) {
   const container = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -53,10 +49,15 @@ export const LessonRenderer = memo(function LessonRenderer({
       ),
       h2: ({ children }: { children?: ReactNode }) => (
         <>
-          {plainText(children) === "Practice" && interaction && (
-            <Experience key={source} kind={interaction} />
-          )}
-          <h2 id={headingId(plainText(children))}>{children}</h2>
+          <h2
+            id={
+              headingId(plainText(children)) === "practice"
+                ? "exercise-heading"
+                : headingId(plainText(children))
+            }
+          >
+            {children}
+          </h2>
         </>
       ),
       h3: ({ children }: { children?: ReactNode }) => (
@@ -110,7 +111,7 @@ export const LessonRenderer = memo(function LessonRenderer({
         </div>
       ),
     }),
-    [source, interaction],
+    [source],
   );
   const plain = (
     <Markdown

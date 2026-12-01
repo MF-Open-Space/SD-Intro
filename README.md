@@ -4,6 +4,8 @@ A concise introduction to the reasoning behind software system design. Learn to 
 
 [Open the visual learning website](https://mf-open-space.github.io/SD-Intro/).
 
+All twenty lessons include interactive visual exploration, the original course notes, static and editable boards, and practice. The interactive models use illustrative inputs to explain concepts; they are not production-system simulations.
+
 This course complements [Engineering Thinking Framework](https://github.com/MF-Open-Space/ETF). The course teaches concepts; Engineering Thinking Framework provides a practical process for applying them: Frame → Design → Build → Verify.
 
 ## Curriculum
