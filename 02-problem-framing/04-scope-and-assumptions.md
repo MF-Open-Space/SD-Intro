@@ -14,6 +14,12 @@ For the first attendance system:
 
 Check the assumption by visiting classrooms or asking staff. If it is false, the design may need to change. We do not need to solve that alternative scenario before confirming it.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/04-scope-and-assumptions.svg)
+
+[Editable Excalidraw board](diagrams/04-scope-and-assumptions.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Exclude one feature from the first room reservation system and identify an assumption worth checking.

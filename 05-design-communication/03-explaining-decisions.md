@@ -18,6 +18,12 @@ For an important decision, record what was chosen, why it fits the requirements,
 
 This explanation helps another developer understand the choice without assuming that one application is always the best design.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/03-explaining-decisions.svg)
+
+[Editable Excalidraw board](diagrams/03-explaining-decisions.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Explain why the club might choose a browser-based reservation application rather than a dedicated mobile application.

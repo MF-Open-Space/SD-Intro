@@ -15,6 +15,12 @@ Focus on assumptions that could change the design if they turn out to be false. 
 
 Record what is known separately from what is assumed. When an assumption is confirmed or disproved, update the note and reconsider the affected decision if necessary.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/03-assumptions.svg)
+
+[Editable Excalidraw board](diagrams/03-assumptions.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A room reservation application assumes members have access to a browser when they need to book. Why does this matter, and how could you check it?

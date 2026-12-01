@@ -16,6 +16,12 @@ These responsibilities may be grouped inside one application. Cohesion means kee
 
 A responsibility is not automatically a separate service. Start with understandable groups of work, then decide how to organize them.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/01-decomposition.svg)
+
+[Editable Excalidraw board](diagrams/01-decomposition.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Identify three responsibilities for a room reservation system.

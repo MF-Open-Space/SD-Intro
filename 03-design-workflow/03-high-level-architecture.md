@@ -17,6 +17,12 @@ The application provides screens for teachers and administrators, checks permiss
 
 This is one candidate design for the baseline requirements. It need not specify every class or endpoint. If the school later requires recording without a network, we would revisit this design rather than assume it already supports that behavior.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/03-high-level-architecture.svg)
+
+[Editable Excalidraw board](diagrams/03-high-level-architecture.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Sketch a reservation application and its record store. Describe what happens when a member requests an available room.

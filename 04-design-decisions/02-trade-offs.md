@@ -18,6 +18,12 @@ Consider the two attendance application designs from the previous lesson.
 
 If the school has a small maintenance team and no need for independent interface releases, one application is a reasonable starting choice. Both designs still need to enforce permissions and protect records. The comparison does not prove either implementation is correct.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/02-trade-offs.svg)
+
+[Editable Excalidraw board](diagrams/02-trade-offs.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 The club has one developer and no requirement for independently released member and administrator interfaces. Which approach would you start with, and why?

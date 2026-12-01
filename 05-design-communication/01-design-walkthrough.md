@@ -18,6 +18,12 @@ For the attendance system:
 
 This explanation makes the design understandable without describing every implementation detail.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/01-design-walkthrough.svg)
+
+[Editable Excalidraw board](diagrams/01-design-walkthrough.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Explain the room reservation design to a club administrator in four or five sentences.

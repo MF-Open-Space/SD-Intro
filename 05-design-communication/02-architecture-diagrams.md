@@ -26,6 +26,12 @@ This shows a successful interaction, not every possible outcome. The structural 
 
 Use meaningful names, label interactions when needed, and avoid details unrelated to the question. A simple sketch is often enough; a formal notation is optional.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/02-architecture-diagrams.svg)
+
+[Editable Excalidraw board](diagrams/02-architecture-diagrams.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Draw the successful interaction when a club member reserves a room. Identify one outcome not shown.

@@ -14,6 +14,12 @@ Ask teachers and administrators how they work today. If collecting records is ea
 
 A useful problem statement is short enough to explain and specific enough to guide the next decision.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/01-problem-statement.svg)
+
+[Editable Excalidraw board](diagrams/01-problem-statement.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A club asks for a QR-code room booking system. Rewrite the request as a possible problem and identify one question to investigate.

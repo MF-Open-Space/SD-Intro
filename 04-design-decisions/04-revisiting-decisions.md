@@ -12,6 +12,12 @@ The original connected design does not support recording during an outage. Befor
 
 Identify which parts of the original design can remain. Reporting and permission rules may still be relevant. Investigate the new recording behavior before deciding how to implement it.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/04-revisiting-decisions.svg)
+
+[Editable Excalidraw board](diagrams/04-revisiting-decisions.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 The club now needs to let members cancel reservations themselves. What should you reconsider?

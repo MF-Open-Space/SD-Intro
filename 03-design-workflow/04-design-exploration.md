@@ -16,6 +16,12 @@ A prototype is a small experimental version of part of a solution. It can help a
 
 If the school later confirms a need for offline recording, investigate that requirement separately. It introduces new questions about saving records and sharing them later; those are beyond the baseline exercise.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/04-design-exploration.svg)
+
+[Editable Excalidraw board](diagrams/04-design-exploration.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Choose one uncertain aspect of the room reservation design and propose a simple investigation.

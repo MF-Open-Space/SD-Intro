@@ -15,6 +15,12 @@ A constraint is a limitation that the design must respect. It may come from budg
 
 A limited budget may favor a simpler deployment. It does not automatically determine the architecture. Confirm which limitations are real and which can be negotiated.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/03-constraints.svg)
+
+[Editable Excalidraw board](diagrams/03-constraints.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A club has a small hosting budget and a developer who prefers a particular language. Which is a constraint?

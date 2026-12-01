@@ -15,6 +15,12 @@ The school needs teachers to record attendance and administrators to review it. 
 
 Both could provide the required behavior. The first groups the interfaces together; the second allows them to evolve separately. Neither is automatically better.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/01-candidate-approaches.svg)
+
+[Editable Excalidraw board](diagrams/01-candidate-approaches.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A club needs members to reserve rooms and administrators to manage bookings. Propose two ways to organize the application.

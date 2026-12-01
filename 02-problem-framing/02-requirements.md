@@ -16,6 +16,12 @@ The numbers are examples, not measured targets. Agree on them with stakeholders.
 
 Avoid vague words such as “fast” without explaining the operation and conditions. Requirements describe expectations; the design determines how to satisfy them.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/02-requirements.svg)
+
+[Editable Excalidraw board](diagrams/02-requirements.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 Write a functional requirement, a quality requirement and a business rule for room reservations.

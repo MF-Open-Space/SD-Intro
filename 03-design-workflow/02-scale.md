@@ -16,6 +16,12 @@ Suppose a school has 600 students, six attendance sessions per day and 200 schoo
 
 The figures are hypothetical and exclude other storage needs. Many teachers may record attendance at the beginning of a session, so demand is not spread evenly throughout the day. A rough estimate tells us what to investigate; it does not prove that a particular design will handle the workload.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/02-scale.svg)
+
+[Editable Excalidraw board](diagrams/02-scale.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 A club has 100 members making two reservations each week. Estimate bookings over 52 weeks.

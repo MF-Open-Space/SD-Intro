@@ -16,6 +16,12 @@ Review the attendance application against three expectations.
 
 If a question exposes a gap, revise the design. If an answer depends on actual behavior, plan a suitable check. State what remains uncertain rather than claiming the design is proven.
 
+## Visual learning board
+
+![Visual explanation of this lesson](diagrams/04-design-review.svg)
+
+[Editable Excalidraw board](diagrams/04-design-review.excalidraw) — download and open in [Excalidraw](https://excalidraw.com/).
+
 ## Practice
 
 An agent proposes a reservation application and says it prevents double bookings. What would you ask before accepting that claim?
